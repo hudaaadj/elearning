@@ -1,0 +1,481 @@
+/* ======================== */
+/* RESET ET BASE           */
+/* ======================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: #f0f2f5;
+    color: #333;
+    min-height: 100vh;
+}
+
+/* ======================== */
+/* CONTENEUR CENTRAL        */
+/* ======================== */
+.container {
+    max-width: 900px;
+    margin: 50px auto;
+    background: #fff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* ======================== */
+/* TITRES                  */
+/* ======================== */
+h2 {
+    margin-bottom: 25px;
+    font-size: 26px;
+    color: #6c63ff;
+    text-align: center;
+}
+
+/* ======================== */
+/* FORMULAIRES              */
+/* ======================== */
+form input, form select, form button {
+    width: 100%;
+    padding: 12px 15px;
+    margin: 8px 0;
+    font-size: 14px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+form input:focus, form select:focus {
+    border-color: #6c63ff;
+    outline: none;
+    box-shadow: 0 0 5px rgba(37,117,252,0.3);
+}
+
+form button {
+    background-color: #6c63ff;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background-color: #fff;
+}
+
+/* ======================== */
+/* LISTES ET LIENS          */
+/* ======================== */
+ul {
+    list-style: none;
+}
+
+ul li {
+    margin: 10px 0;
+}
+
+ul li a {
+    color: #2575fc;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+ul li a:hover {
+    text-decoration: underline;
+}
+
+/* ======================== */
+/* TABLEAUX                */
+/* ======================== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table th, table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+
+table th {
+    background-color: #2575fc;
+    color: #fff;
+}
+
+table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+table a {
+    color: #6a11cb;
+    text-decoration: none;
+}
+
+table a:hover {
+    text-decoration: underline;
+}
+
+/* ======================== */
+/* MESSAGES                */
+/* ======================== */
+p {
+    font-size: 14px;
+}
+
+p[style*="color:red"] {
+    color: #e74c3c;
+    font-weight: bold;
+}
+
+p[style*="color:green"] {
+    color: #27ae60;
+    font-weight: bold;
+}
+
+/* ======================== */
+/* RESPONSIVE              */
+/* ======================== */
+@media(max-width: 768px) {
+    .container {
+        padding: 20px;
+        margin: 20px;
+    }
+    table th, table td {
+        padding: 8px;
+    }
+}
+
+/* ======================== */
+/* NAVBAR                  */
+/* ======================== */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background-color: #6c63ff;
+}
+
+.navbar .logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+}
+
+.navbar ul li {
+    margin-left: 25px;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar ul li a:hover {
+    text-decoration: underline;
+}
+
+/* ======================== */
+/* HERO SECTION             */
+/* ======================== */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 60px;
+    min-height: calc(100vh - 70px);
+    background: #f0f2f5;
+}
+
+.hero-text {
+    width: 50%;
+}
+
+.hero-text h1 {
+    font-size: 42px;
+    color: #6c63ff;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.btn {
+    padding: 12px 30px;
+    background: #6c63ff;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #fff;
+}
+
+/* ======================== */
+/* IMAGE                    */
+/* ======================== */
+.hero-image {
+    width: 42%;
+    text-align: right;
+}
+
+.hero-image img {
+    max-width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* ======================== */
+/* RESPONSIVE               */
+/* ======================== */
+@media (max-width: 900px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-text, .hero-image {
+        width: 100%;
+    }
+
+    .hero-image {
+        margin-top: 40px;
+    }
+}
+
+/* ======================== */
+/* LOGIN PAGE               */
+/* ======================== */
+
+.login-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px;
+    min-height: calc(100vh - 70px);
+    background: #f0f2f5;
+}
+
+/* FORMULAIRE */
+.login-form {
+    width: 45%;
+    background: #fff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.login-form h2 {
+    text-align: left;
+    margin-bottom: 25px;
+}
+
+/* IMAGE */
+.login-image {
+    width: 42%;
+    text-align: right;
+}
+
+.login-image img {
+    max-width: 100%;
+    border-radius: 25px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+/* RESPONSIVE LOGIN */
+@media (max-width: 900px) {
+    .login-section {
+        flex-direction: column;
+        padding: 30px;
+    }
+
+    .login-form,
+    .login-image {
+        width: 100%;
+    }
+
+    .login-image {
+        margin-top: 40px;
+        text-align: center;
+    }
+}
+/* ======================== */
+/* DASHBOARD LAYOUT         */
+/* ======================== */
+
+.dashboard {
+    display: flex;
+    min-height: 100vh;
+    background: #f0f2f5;
+}
+
+/* ======================== */
+/* SIDEBAR                  */
+/* ======================== */
+
+.sidebar {
+    width: 260px;
+    background: linear-gradient(180deg, #6c63ff, #4834d4);
+    color: white;
+    padding: 30px 20px;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+}
+
+.sidebar-logo {
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 40px;
+    color: white;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar ul li {
+    margin: 18px 0;
+}
+
+.sidebar ul li a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 12px 15px;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.sidebar ul li a:hover,
+.sidebar ul li a.active {
+    background: rgba(255,255,255,0.2);
+}
+
+.sidebar .logout {
+    margin-top: 40px;
+}
+
+/* ======================== */
+/* CONTENU DASHBOARD        */
+/* ======================== */
+
+.dashboard-content {
+    margin-left: 260px;
+    padding: 40px;
+    width: calc(100% - 260px);
+}
+
+.dashboard-header {
+    background: white;
+    padding: 25px 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    margin-bottom: 30px;
+}
+
+.dashboard-header h1 {
+    color: #6c63ff;
+    margin-bottom: 8px;
+}
+
+/* ======================== */
+/* CARDS                    */
+/* ======================== */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #6c63ff;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #555;
+    font-size: 14px;
+}
+
+/* ======================== */
+/* RESPONSIVE               */
+/* ======================== */
+
+@media(max-width: 900px) {
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+    }
+
+    .dashboard-content {
+        margin-left: 0;
+        width: 100%;
+    }
+}
+/* ======================== */
+/* MODULES                  */
+/* ======================== */
+.modules-section {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.module-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.module-card h3 {
+    color: #6c63ff;
+    margin-bottom: 10px;
+}
+
+.module-card h4 {
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.student-list li {
+    margin: 6px 0;
+    font-size: 14px;
+}
